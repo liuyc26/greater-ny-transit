@@ -1,5 +1,5 @@
 {
-  "built_at": 1795630600,
+  "built_at": 1795715874,
   "agencies": {
     "lirr": {
       "name": "Long Island Rail Road",
@@ -15,15 +15,15 @@
       "distinct_shapes": 77,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1795630577
+      "built_at": 1795715859
     },
     "mnr": {
       "name": "Metro-North Railroad",
-      "trips_total": 33004,
-      "trips_qualifying": 26577,
+      "trips_total": 33084,
+      "trips_qualifying": 26657,
       "directions": {
-        "inbound": 13197,
-        "outbound": 13380
+        "inbound": 13239,
+        "outbound": 13418
       },
       "routes": 5,
       "stops": 105,
@@ -31,39 +31,39 @@
       "distinct_shapes": 10,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1795630579
+      "built_at": 1795715860
     },
     "njt_rail": {
       "name": "NJ Transit Rail",
-      "trips_total": 1256,
-      "trips_qualifying": 891,
+      "trips_total": 528,
+      "trips_qualifying": 342,
       "directions": {
-        "inbound": 440,
-        "outbound": 451
+        "inbound": 167,
+        "outbound": 175
       },
       "routes": 11,
-      "stops": 154,
-      "shapes": 891,
-      "distinct_shapes": 112,
+      "stops": 144,
+      "shapes": 342,
+      "distinct_shapes": 42,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1795630582
+      "built_at": 1795715861
     },
     "njt_bus": {
       "name": "NJ Transit Bus",
-      "trips_total": 22762,
-      "trips_qualifying": 7778,
+      "trips_total": 20634,
+      "trips_qualifying": 7015,
       "directions": {
-        "inbound": 3873,
-        "outbound": 3905
+        "inbound": 3490,
+        "outbound": 3525
       },
-      "routes": 75,
-      "stops": 4992,
-      "shapes": 923,
-      "distinct_shapes": 538,
-      "ambiguous_keys": 1285,
+      "routes": 70,
+      "stops": 4786,
+      "shapes": 815,
+      "distinct_shapes": 494,
+      "ambiguous_keys": 1179,
       "trips_missing_shape": 0,
-      "built_at": 1795630600
+      "built_at": 1795715874
     }
   }
 }
