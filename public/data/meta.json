@@ -1,5 +1,5 @@
 {
-  "built_at": 1795883334,
+  "built_at": 1795970228,
   "agencies": {
     "lirr": {
       "name": "Long Island Rail Road",
@@ -15,7 +15,7 @@
       "distinct_shapes": 77,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1795883311
+      "built_at": 1795970203
     },
     "mnr": {
       "name": "Metro-North Railroad",
@@ -31,39 +31,39 @@
       "distinct_shapes": 10,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1795883314
+      "built_at": 1795970205
     },
     "njt_rail": {
       "name": "NJ Transit Rail",
-      "trips_total": 488,
-      "trips_qualifying": 304,
+      "trips_total": 1235,
+      "trips_qualifying": 870,
       "directions": {
-        "inbound": 149,
-        "outbound": 155
+        "inbound": 432,
+        "outbound": 438
       },
-      "routes": 9,
-      "stops": 118,
-      "shapes": 304,
-      "distinct_shapes": 34,
+      "routes": 10,
+      "stops": 154,
+      "shapes": 870,
+      "distinct_shapes": 112,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1795883316
+      "built_at": 1795970208
     },
     "njt_bus": {
       "name": "NJ Transit Bus",
-      "trips_total": 17118,
-      "trips_qualifying": 5105,
+      "trips_total": 23284,
+      "trips_qualifying": 7943,
       "directions": {
-        "inbound": 2539,
-        "outbound": 2566
+        "inbound": 4062,
+        "outbound": 3881
       },
-      "routes": 47,
-      "stops": 3804,
-      "shapes": 398,
-      "distinct_shapes": 207,
-      "ambiguous_keys": 1167,
+      "routes": 76,
+      "stops": 5001,
+      "shapes": 947,
+      "distinct_shapes": 544,
+      "ambiguous_keys": 1262,
       "trips_missing_shape": 0,
-      "built_at": 1795883334
+      "built_at": 1795970228
     }
   }
 }
