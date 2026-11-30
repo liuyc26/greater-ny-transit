@@ -1,13 +1,13 @@
 {
-  "built_at": 1795970228,
+  "built_at": 1796071048,
   "agencies": {
     "lirr": {
       "name": "Long Island Rail Road",
-      "trips_total": 1756,
-      "trips_qualifying": 1235,
+      "trips_total": 1757,
+      "trips_qualifying": 1238,
       "directions": {
-        "inbound": 612,
-        "outbound": 623
+        "inbound": 623,
+        "outbound": 615
       },
       "routes": 11,
       "stops": 117,
@@ -15,15 +15,15 @@
       "distinct_shapes": 77,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1795970203
+      "built_at": 1796071027
     },
     "mnr": {
       "name": "Metro-North Railroad",
-      "trips_total": 33084,
-      "trips_qualifying": 26657,
+      "trips_total": 26971,
+      "trips_qualifying": 21553,
       "directions": {
-        "inbound": 13239,
-        "outbound": 13418
+        "outbound": 10882,
+        "inbound": 10671
       },
       "routes": 5,
       "stops": 105,
@@ -31,39 +31,39 @@
       "distinct_shapes": 10,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1795970205
+      "built_at": 1796071029
     },
     "njt_rail": {
       "name": "NJ Transit Rail",
-      "trips_total": 1235,
-      "trips_qualifying": 870,
+      "trips_total": 772,
+      "trips_qualifying": 590,
       "directions": {
-        "inbound": 432,
-        "outbound": 438
+        "inbound": 295,
+        "outbound": 295
       },
       "routes": 10,
       "stops": 154,
-      "shapes": 870,
-      "distinct_shapes": 112,
+      "shapes": 590,
+      "distinct_shapes": 107,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1795970208
+      "built_at": 1796071031
     },
     "njt_bus": {
       "name": "NJ Transit Bus",
-      "trips_total": 23284,
-      "trips_qualifying": 7943,
+      "trips_total": 16113,
+      "trips_qualifying": 5709,
       "directions": {
-        "inbound": 4062,
-        "outbound": 3881
+        "inbound": 2955,
+        "outbound": 2754
       },
       "routes": 76,
-      "stops": 5001,
-      "shapes": 947,
-      "distinct_shapes": 544,
-      "ambiguous_keys": 1262,
+      "stops": 4999,
+      "shapes": 766,
+      "distinct_shapes": 523,
+      "ambiguous_keys": 539,
       "trips_missing_shape": 0,
-      "built_at": 1795970228
+      "built_at": 1796071048
     }
   }
 }
