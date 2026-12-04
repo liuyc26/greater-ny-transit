@@ -1,5 +1,5 @@
 {
-  "built_at": 1796290497,
+  "built_at": 1796401916,
   "agencies": {
     "lirr": {
       "name": "Long Island Rail Road",
@@ -15,15 +15,15 @@
       "distinct_shapes": 77,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1796290476
+      "built_at": 1796401892
     },
     "mnr": {
       "name": "Metro-North Railroad",
-      "trips_total": 26998,
-      "trips_qualifying": 21580,
+      "trips_total": 26925,
+      "trips_qualifying": 21605,
       "directions": {
-        "outbound": 10904,
-        "inbound": 10676
+        "outbound": 10920,
+        "inbound": 10685
       },
       "routes": 5,
       "stops": 105,
@@ -31,39 +31,39 @@
       "distinct_shapes": 10,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1796290478
+      "built_at": 1796401895
     },
     "njt_rail": {
       "name": "NJ Transit Rail",
-      "trips_total": 772,
-      "trips_qualifying": 590,
+      "trips_total": 1233,
+      "trips_qualifying": 868,
       "directions": {
-        "inbound": 295,
-        "outbound": 295
+        "inbound": 431,
+        "outbound": 437
       },
       "routes": 10,
       "stops": 154,
-      "shapes": 590,
-      "distinct_shapes": 107,
+      "shapes": 868,
+      "distinct_shapes": 112,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1796290480
+      "built_at": 1796401897
     },
     "njt_bus": {
       "name": "NJ Transit Bus",
-      "trips_total": 16143,
-      "trips_qualifying": 5738,
+      "trips_total": 26068,
+      "trips_qualifying": 8587,
       "directions": {
-        "inbound": 2961,
-        "outbound": 2777
+        "inbound": 4386,
+        "outbound": 4201
       },
       "routes": 76,
       "stops": 4999,
-      "shapes": 777,
-      "distinct_shapes": 523,
-      "ambiguous_keys": 559,
+      "shapes": 982,
+      "distinct_shapes": 543,
+      "ambiguous_keys": 1433,
       "trips_missing_shape": 0,
-      "built_at": 1796290497
+      "built_at": 1796401916
     }
   }
 }
