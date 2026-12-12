@@ -1,5 +1,5 @@
 {
-  "built_at": 1796950246,
+  "built_at": 1797037087,
   "agencies": {
     "lirr": {
       "name": "Long Island Rail Road",
@@ -15,15 +15,15 @@
       "distinct_shapes": 78,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1796950229
+      "built_at": 1797037070
     },
     "mnr": {
       "name": "Metro-North Railroad",
-      "trips_total": 27724,
-      "trips_qualifying": 22258,
+      "trips_total": 27092,
+      "trips_qualifying": 21718,
       "directions": {
-        "inbound": 11043,
-        "outbound": 11215
+        "inbound": 10781,
+        "outbound": 10937
       },
       "routes": 5,
       "stops": 105,
@@ -31,39 +31,39 @@
       "distinct_shapes": 10,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1796950231
+      "built_at": 1797037071
     },
     "njt_rail": {
       "name": "NJ Transit Rail",
-      "trips_total": 774,
-      "trips_qualifying": 596,
+      "trips_total": 1291,
+      "trips_qualifying": 899,
       "directions": {
-        "inbound": 298,
-        "outbound": 298
+        "inbound": 446,
+        "outbound": 453
       },
-      "routes": 10,
-      "stops": 154,
-      "shapes": 596,
-      "distinct_shapes": 107,
+      "routes": 11,
+      "stops": 155,
+      "shapes": 899,
+      "distinct_shapes": 118,
       "ambiguous_keys": 0,
       "trips_missing_shape": 0,
-      "built_at": 1796950233
+      "built_at": 1797037074
     },
     "njt_bus": {
       "name": "NJ Transit Bus",
-      "trips_total": 16119,
-      "trips_qualifying": 5738,
+      "trips_total": 26019,
+      "trips_qualifying": 8587,
       "directions": {
-        "inbound": 2961,
-        "outbound": 2777
+        "inbound": 4386,
+        "outbound": 4201
       },
       "routes": 76,
       "stops": 4999,
-      "shapes": 777,
-      "distinct_shapes": 523,
-      "ambiguous_keys": 559,
+      "shapes": 982,
+      "distinct_shapes": 543,
+      "ambiguous_keys": 1433,
       "trips_missing_shape": 0,
-      "built_at": 1796950246
+      "built_at": 1797037087
     }
   }
 }
